@@ -1,0 +1,11 @@
+# 1. Delete the broken environment
+Remove-Item -Recurse -Force .venv
+
+# 2. Create a new one using Python 3.12 specifically
+py -3.12 -m venv .venv
+
+# 3. Activate the new environment
+.\.venv\Scripts\activate
+
+# 4. Install your requirements (PyTorch will work now!)
+pip install -r requirements.txt
